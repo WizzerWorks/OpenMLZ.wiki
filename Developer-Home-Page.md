@@ -1,0 +1,1 @@
+This page provides information on how to build and test OpenML for the Linux and Windows platforms.
